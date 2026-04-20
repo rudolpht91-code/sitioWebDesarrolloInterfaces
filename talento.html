@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtTech Fest - Talento</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">ArtTech Fest</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="talento.html" class="active">Talento</a></li>
+                    <li><a href="empresas.html">Empresas</a></li>
+                    <li><a href="talleres.html">Talleres</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 style="text-align: center; margin-bottom: 20px;">Talento en el Medio Digital</h1>
+        <p style="text-align: center; color: #555; margin-bottom: 40px;">Casos de éxito y portafolios de nuestra comunidad creativa.</p>
+
+        <!-- Video Reel -->
+        <div class="hero-video-placeholder" style="height: 350px; margin-bottom: 50px; background-color: #000; position: relative;">
+            <video controls style="width: 100%; height: 100%;">
+                <source src="imagenes/Generación_de_video_de_arte_digital.mp4" type="video/mp4">
+                Tu navegador no soporta el video.
+            </video>
+        </div>
+
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 style="color: var(--naranja-sunset); border-bottom: 2px solid var(--naranja-sunset); display: inline-block; padding-bottom: 10px; margin-bottom: 5px;">Galería de Trabajos</h2>
+            <p style="color: var(--gris-oxford); font-size: 0.85rem; font-weight: bold; text-transform: uppercase; letter-spacing: 1px;">Da clic para mas información</p>
+        </div>
+        
+        <div class="galeria-grid">
+            <div class="galeria-item" onclick="openModal('Ilustración Conceptual', 'Esta vibrante ilustración que mezcla fantasía oscura y folclore sirvió como el arte conceptual principal para un videojuego indie, utilizándose tanto para el diseño de los personajes dentro del motor gráfico como para la imagen central de su exitosa campaña de financiamiento.')">
+                <img src="imagenes/galeria_1.png" alt="Trabajo Digital 1">
+                <div class="galeria-info">
+                    <h4>Ilustración Conceptual</h4>
+                    <p>Por: Ana R.</p>
+                </div>
+            </div>
+            <div class="galeria-item" onclick="openModal('Diseño de Interfaz UX', 'Este moderno sistema UI/UX en tonos pastel fue rediseñado para una plataforma de rentas por internet, ofreciendo una interfaz intuitiva y organizada. Esta actualización transformó por completo la experiencia de uso, facilitando una interacción y comunicación mucho más clara y fluida entre los anfitriones y sus huéspedes, lo que elevó la satisfacción de los usuarios y se tradujo en un aumento notable en los ingresos de la compañía.')">
+                <img src="imagenes/galeria_2.png" alt="Trabajo Digital 2">
+                <div class="galeria-info">
+                    <h4>Diseño de Interfaz UX</h4>
+                    <p>Por: Carlos M.</p>
+                </div>
+            </div>
+            <div class="galeria-item" onclick="openModal('Modelado 3D', 'Este detallado escenario isométrico de un pueblo del desierto fue creado como el entorno central de una innovadora instalación de arte inmersivo. El modelo fue optimizado para ser explorado a través de cascos de realidad virtual y proyecciones de video mapping a gran escala, permitiendo a los espectadores caminar y sumergirse por completo dentro de esta arquitectura digital en una experiencia verdaderamente envolvente.')">
+                <img src="imagenes/galeria_3.png" alt="Trabajo Digital 3">
+                <div class="galeria-info">
+                    <h4>Modelado 3D</h4>
+                    <p>Por: Luis G.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal para Información de Galería -->
+    <div id="modalTendencia" class="modal-tendencia" onclick="closeModal()">
+        <div class="modal-tendencia-content" onclick="event.stopPropagation()">
+            <span class="close-tendencia" onclick="closeModal()">&times;</span>
+            <h3 id="modalTitle">Título de la Obra</h3>
+            <p id="modalDescription" style="text-align: center;">Descripción detallada.</p>
+            <button class="btn-sutil" onclick="closeModal()">Cerrar</button>
+        </div>
+    </div>
+
+    <script>
+        function openModal(title, description) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalDescription').innerText = description;
+            document.getElementById('modalTendencia').style.display = 'flex';
+        }
+        function closeModal() {
+            document.getElementById('modalTendencia').style.display = 'none';
+        }
+    </script>
+
+    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ArtTech Fest - Rodolfo Hernández Torres.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

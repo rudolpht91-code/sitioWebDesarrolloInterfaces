@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtTech Fest - Talleres</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">ArtTech Fest</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="talento.html">Talento</a></li>
+                    <li><a href="empresas.html">Empresas</a></li>
+                    <li><a href="talleres.html" class="active">Talleres</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 style="text-align: center; margin-bottom: 20px;">Ruta de Aprendizaje y Talleres</h1>
+        <p style="text-align: center; color: #555; margin-bottom: 40px;">Fórmate en las habilidades más demandadas de la industria digital.</p>
+
+        <!-- Calendario Dinámico (Placeholder visual) -->
+        <div style="background-color: var(--gris-oxford); padding: 20px; border-radius: 8px; color: white; text-align: center; margin-bottom: 50px;">
+            <h2 style="color: var(--verde-limon); margin-bottom: 10px;">Próximas Sesiones</h2>
+            <img src="imagenes/calendario_ui.png" alt="Calendario" style="max-width: 100%; border-radius: 4px; opacity: 0.9;">
+        </div>
+
+        <div style="text-align: center; margin-bottom: 30px;">
+            <h2 style="color: var(--gris-oxford); margin-bottom: 5px;">Nuestros Talleres</h2>
+            <p style="color: var(--naranja-sunset); font-size: 0.9rem; font-weight: bold; text-transform: uppercase;">Da click en la imágen para más información</p>
+        </div>
+        
+        <div class="talleres-grid">
+            <!-- Taller 1 -->
+            <div class="taller-card" onclick="openModal('1. Fundamentos UX/UI', '<strong>¿Qué es?</strong> Es una introducción esencial al mundo de la Experiencia de Usuario (UX) y el Diseño de Interfaz (UI). Se enfoca en entender cómo las personas interactúan con los productos digitales.<br><br><strong>¿Qué aprenderás?</strong> Aprenderás a diseñar basándote en las necesidades reales del usuario. Descubrirás cómo estructurar la información (wireframes), crear flujos de navegación intuitivos y aplicar principios de diseño visual utilizando herramientas modernas del sector.')">
+                <div class="taller-img">
+                    <img src="imagenes/icon_ux.png" alt="Fundamentos UX/UI">
+                </div>
+                <div class="taller-info">
+                    <h3 style="color: var(--naranja-sunset);">Fundamentos UX/UI</h3>
+                    <p style="font-size: 0.9rem; color: #666; margin-top: 10px;">Diseña experiencias centradas en el usuario.</p>
+                </div>
+            </div>
+
+            <!-- Taller 2 -->
+            <div class="taller-card" onclick="openModal('2. Modelado 3D Básico', '<strong>¿Qué es?</strong> Es tu primer paso para dar el salto del plano bidimensional (2D) al espacio tridimensional (3D). Este taller desmitifica la complejidad del software 3D.<br><br><strong>¿Qué aprenderás?</strong> Conocerás los conceptos fundamentales de la geometría digital y la manipulación del espacio. Aprenderás a crear y modificar volúmenes básicos, entender el uso de polígonos y familiarizarte con las herramientas necesarias para construir tus propios objetos.')">
+                <div class="taller-img">
+                    <img src="imagenes/icon_3d.png" alt="Modelado 3D Básico">
+                </div>
+                <div class="taller-info">
+                    <h3 style="color: var(--naranja-sunset);">Modelado 3D Básico</h3>
+                    <p style="font-size: 0.9rem; color: #666; margin-top: 10px;">Construye en un entorno con profundidad.</p>
+                </div>
+            </div>
+
+            <!-- Taller 3 -->
+            <div class="taller-card" onclick="openModal('3. Branding Estratégico', '<strong>¿Qué es?</strong> Es el arte y la ciencia de construir marcas que la gente recuerde y prefiera. Se trata de definir la personalidad, la voz y el propósito de una empresa.<br><br><strong>¿Qué aprenderás?</strong> Aprenderás a traducir los valores y objetivos de un negocio en una identidad visual sólida (colores, tipografía, composición) y a acompañar ese diseño con una narrativa poderosa (storytelling).')">
+                <div class="taller-img">
+                    <img src="imagenes/icon_branding.png" alt="Branding Estratégico">
+                </div>
+                <div class="taller-info">
+                    <h3 style="color: var(--naranja-sunset);">Branding Estratégico</h3>
+                    <p style="font-size: 0.9rem; color: #666; margin-top: 10px;">Construye marcas que la gente recuerde.</p>
+                </div>
+            </div>
+            
+            <!-- Taller 4 -->
+            <div class="taller-card" onclick="openModal('4. IA para Creativos', '<strong>¿Qué es?</strong> Un taller enfocado en la adaptación a las nuevas tecnologías, abordando la IA como un poderoso asistente colaborativo diseñado para potenciar el talento humano.<br><br><strong>¿Qué aprenderás?</strong> Descubrirás cómo integrar herramientas de IA generativa en tu rutina de trabajo. Aprenderás a comunicarte con la IA (prompting) para agilizar la lluvia de ideas y generar variaciones rápidas de diseño.')">
+                <div class="taller-img">
+                    <img src="imagenes/icon_ai.png" alt="IA para Creativos">
+                </div>
+                <div class="taller-info">
+                    <h3 style="color: var(--naranja-sunset);">IA para Creativos</h3>
+                    <p style="font-size: 0.9rem; color: #666; margin-top: 10px;">Potencia tu talento con Inteligencia Artificial.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Modal para Información de Talleres -->
+    <div id="modalTendencia" class="modal-tendencia" onclick="closeModal()">
+        <div class="modal-tendencia-content" onclick="event.stopPropagation()">
+            <span class="close-tendencia" onclick="closeModal()">&times;</span>
+            <h3 id="modalTitle" style="color: var(--verde-limon);">Título del Taller</h3>
+            <p id="modalDescription" style="text-align: left; font-size: 0.95rem;"></p>
+            <div style="margin-top: 30px; display: flex; justify-content: center; gap: 10px;">
+                <button class="btn-principal" onclick="inscribirme()">Inscribirme</button>
+                <button class="btn-sutil" onclick="closeModal()">Cerrar</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openModal(title, description) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalDescription').innerHTML = description;
+            document.getElementById('modalTendencia').style.display = 'flex';
+        }
+        function closeModal() {
+            document.getElementById('modalTendencia').style.display = 'none';
+        }
+        function inscribirme() {
+            window.open('https://wa.me/1234567890', '_blank');
+        }
+    </script>
+
+    <!-- Botón de WhatsApp con llamado a la acción -->
+    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank" title="Inscríbete ahora por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ArtTech Fest - Rodolfo Hernández Torres.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

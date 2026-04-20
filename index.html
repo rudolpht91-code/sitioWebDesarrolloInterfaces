@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtTech Fest - Inicio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- FontAwesome for WhatsApp Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">ArtTech Fest</div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="talento.html">Talento</a></li>
+                    <li><a href="empresas.html">Empresas</a></li>
+                    <li><a href="talleres.html">Talleres</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section (Welcome + Video) -->
+        <section class="hero" id="home">
+            <div class="container">
+                <h1>El Arte en la Era Digital</h1>
+                <p>Descubre cómo la creatividad se convierte en el motor estratégico de la economía moderna. Únete a la comunidad de exploradores creativos.</p>
+                
+                <div class="hero-video-placeholder" id="heroVideoContainer" onclick="playVideo()">
+                    <img src="imagenes/hero_bg.png" alt="Video Hero Background">
+                    <i class="fas fa-play-circle play-icon"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Definición Section (Merged as Landing Page Content) -->
+        <section class="definicion-seccion" id="definicion">
+            <div class="container">
+                <h2>¿Qué es el Arte Visual Hoy?</h2>
+                <p style="margin-bottom: 40px; color: #555;">La evolución del diseño y su impacto en la economía naranja.</p>
+                
+                <div class="linea-tiempo">
+                    <div class="timeline-item">
+                        <h3>1990s</h3>
+                        <p>Diseño tradicional enfocado en medios impresos.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>2000s</h3>
+                        <p>Auge de la web y el diseño interactivo básico.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>2010s</h3>
+                        <p>Mobile first, UX/UI se convierte en estándar.</p>
+                    </div>
+                    <div class="timeline-item">
+                        <h3>2020s+</h3>
+                        <p>Convergencia de la IA y el CriptoArte en el branding estratégico.</p>
+                    </div>
+                </div>
+
+                <div style="margin-top: 40px;">
+                    <img src="imagenes/infografia_arte.png" alt="Infografía Interactiva" style="max-width: 100%; border-radius: 8px;">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: El Arte como Motor Estratégico -->
+        <section style="background-color: var(--fondo-claro); padding: 60px 20px;" id="motor-estrategico">
+            <div class="container">
+                <h2 style="text-align: center; margin-bottom: 40px;">El Arte como Motor Estratégico</h2>
+                
+                <div class="galeria-grid">
+                    <div class="galeria-item">
+                        <img src="imagenes/casos_exito.png" alt="Casos de Éxito Digital">
+                        <div class="galeria-info">
+                            <h4 style="color: var(--naranja-sunset);">Casos de Éxito Digital</h4>
+                            <p style="font-size: 0.9rem; color: #666;">Marcas que transformaron su industria a través del arte visual.</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="imagenes/tendencias_branding.png" alt="Tendencias en Branding">
+                        <div class="galeria-info">
+                            <h4 style="color: var(--naranja-sunset);">Tendencias en Branding</h4>
+                            <p style="font-size: 0.9rem; color: #666;">El futuro de la identidad corporativa y la conexión emocional.</p>
+                        </div>
+                    </div>
+                    <div class="galeria-item">
+                        <img src="imagenes/criptoarte.png" alt="Mercado del CriptoArte">
+                        <div class="galeria-info">
+                            <h4 style="color: var(--naranja-sunset);">Mercado del CriptoArte</h4>
+                            <p style="font-size: 0.9rem; color: #666;">Explorando el impacto de los NFTs y el blockchain en el arte.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carrusel de Tendencias Corporativas Real -->
+                <div style="margin-top: 60px; text-align: center;">
+                    <h3 style="color: var(--gris-oxford); margin-bottom: 5px;">Tendencias Corporativas 2026</h3>
+                    <p style="color: var(--naranja-sunset); font-size: 0.9rem; margin-bottom: 25px; font-weight: bold;">Da clic en cada imagen para conocer dicha tendencia</p>
+                    <div class="carrusel-container">
+                        <div class="carrusel-track">
+                            <div class="carrusel-slide" onclick="openModal('Minimalismo Digital', 'Esta tendencia prioriza la funcionalidad absoluta eliminando elementos superfluos. El objetivo es reducir la carga cognitiva del usuario y optimizar la velocidad de carga para una navegación fluida y eficiente.')">
+                                <img src="imagenes/tendencia_1.png" alt="Minimalismo Digital">
+                                <div class="carrusel-caption">Tendencia 1: Minimalismo Digital y UX Limpio</div>
+                            </div>
+                            <div class="carrusel-slide" onclick="openModal('Branding Generativo', 'El uso de algoritmos de Inteligencia Artificial permite crear identidades visuales dinámicas que se adaptan en tiempo real. Esto ofrece una experiencia de marca personalizada, única y evolutiva para cada interacción.')">
+                                <img src="imagenes/tendencia_2.png" alt="Branding Generativo">
+                                <div class="carrusel-caption">Tendencia 2: Branding Generativo asistido por IA</div>
+                            </div>
+                            <div class="carrusel-slide" onclick="openModal('Interfaces Inmersivas', 'La integración de elementos 3D y profundidad rompe la bidimensionalidad tradicional de la web. Se crean entornos envolventes que aumentan el engagement y facilitan la comprensión de productos complejos.')">
+                                <img src="imagenes/tendencia_3.png" alt="Interfaces Inmersivas">
+                                <div class="carrusel-caption">Tendencia 3: Interfaces Inmersivas y 3D</div>
+                            </div>
+                            <div class="carrusel-slide" onclick="openModal('Eco-Design Visual', 'Busca reducir la huella de carbono digital mediante el uso de paletas de colores de bajo consumo (Dark Mode) y la optimización extrema de activos multimedia para ahorrar energía en los servidores y dispositivos.')">
+                                <img src="imagenes/tendencia_4.png" alt="Eco-Design Visual">
+                                <div class="carrusel-caption">Tendencia 4: Eco-Design y Estética Sostenible</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Modal para Tendencias -->
+                    <div id="modalTendencia" class="modal-tendencia" onclick="closeModal()">
+                        <div class="modal-tendencia-content" onclick="event.stopPropagation()">
+                            <span class="close-tendencia" onclick="closeModal()">&times;</span>
+                            <h3 id="modalTitle">Título</h3>
+                            <p id="modalDescription">Descripción breve de la tendencia.</p>
+                            <button class="btn-sutil" onclick="closeModal()">Cerrar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        function playVideo() {
+            const container = document.getElementById('heroVideoContainer');
+            container.innerHTML = '<video controls autoplay style="width: 100%; height: 100%; object-fit: cover; border-radius: 8px;"><source src="imagenes/inicioArtTechFest.mp4" type="video/mp4">Tu navegador no soporta el video.</video>';
+            container.onclick = null;
+            container.style.cursor = 'default';
+        }
+
+        function openModal(title, description) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('modalDescription').innerText = description;
+            document.getElementById('modalTendencia').style.display = 'flex';
+        }
+        function closeModal() {
+            document.getElementById('modalTendencia').style.display = 'none';
+        }
+    </script>
+
+    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank" aria-label="Contactar por WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ArtTech Fest - Rodolfo Hernández Torres. Proyecto Académico UNITEC.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

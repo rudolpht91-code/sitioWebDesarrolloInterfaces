@@ -1,0 +1,89 @@
+LISTA DE IMÁGENES REQUERIDAS PARA EL SITIO WEB (ACTUALIZADO A .PNG)
+==============================================================
+Ubicación de todas las imágenes: carpeta "imagenes/"
+
+1. PARA index.html (Inicio, Definición y Motor Estratégico)
+---------------------------------------------------------
+- hero_bg.png
+  Descripción: Imagen de portada para el video de inicio.
+
+- inicioArtTechFest.mp4
+  Descripción: Video principal de bienvenida para la sección Hero.
+  Resolución sugerida: 1920x1080px.
+
+- infografia_arte.png
+  Descripción: Línea de tiempo visual sobre la evolución del diseño.
+  Resolución sugerida: 1200x800px.
+
+- casos_exito.png
+  Descripción: Imagen para el bloque de "Casos de Éxito Digital".
+  Resolución sugerida: 800x600px.
+
+- tendencias_branding.png
+  Descripción: Imagen para el bloque de "Tendencias en Branding".
+  Resolución sugerida: 800x600px.
+
+- criptoarte.png
+  Descripción: Imagen para el bloque de "Mercado del CriptoArte".
+  Resolución sugerida: 800x600px.
+
+- tendencia_1.png
+  Descripción: Imagen para la primera diapositiva del carrusel (Minimalismo Digital).
+  Resolución sugerida: 1200x600px.
+
+- tendencia_2.png
+  Descripción: Imagen para la segunda diapositiva del carrusel (Branding Generativo).
+  Resolución sugerida: 1200x600px.
+
+- tendencia_3.png
+  Descripción: Imagen para la tercera diapositiva del carrusel (Interfaces Inmersivas).
+  Resolución sugerida: 1200x600px.
+
+- tendencia_4.png
+  Descripción: Imagen para la cuarta diapositiva del carrusel (Eco-Design).
+  Resolución sugerida: 1200x600px.
+
+2. PARA talento.html
+--------------------
+- reel_bg.png
+  Descripción: Thumbnail para el video Reel de la comunidad.
+  Resolución sugerida: 1200x800px.
+
+- galeria_1.png
+  Descripción: Primer trabajo del portafolio.
+  Resolución sugerida: 800x800px.
+
+- galeria_2.png
+  Descripción: Segundo trabajo del portafolio.
+  Resolución sugerida: 800x800px.
+
+- galeria_3.png
+  Descripción: Tercer trabajo del portafolio.
+  Resolución sugerida: 800x800px.
+
+3. PARA empresas.html
+---------------------
+- documental_bg.svg
+  Descripción: Imagen vectorial de vista previa para el documental. (Póster generado).
+
+- impacto_Arte.png
+  Descripción: Infografía o gráfico que ilustra el impacto del arte digital en el mundo empresarial.
+  Resolución sugerida: 1200x600px.
+
+4. PARA talleres.html
+---------------------
+- calendario_ui.png
+  Descripción: Imagen de la interfaz del calendario de talleres.
+  Resolución sugerida: 1000x500px.
+
+- icon_ux.png
+  Descripción: Icono minimalista para el taller de UX/UI.
+
+- icon_3d.png
+  Descripción: Icono minimalista para el taller de Modelado 3D.
+
+- icon_branding.png
+  Descripción: Icono minimalista para el taller de Branding.
+
+- icon_ai.png
+  Descripción: Icono minimalista para el taller de IA.
